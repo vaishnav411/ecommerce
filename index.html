@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Document</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#fdf8ee;
+}
+
+/* Navbar */
+.navbar{
+    padding:15px 40px;
+    background: rgba(26,26,26,0.97) !important;
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-bottom: 1.5px solid rgba(201,168,76,0.25);
+    box-shadow:0 2px 16px rgba(0,0,0,0.25);
+}
+
+.navbar-brand{
+    font-size:28px;
+    font-weight:bold;
+    background: linear-gradient(90deg, #c9a84c, #f0d080);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.nav-link{
+    font-size:18px;
+    margin-left:15px;
+    transition:0.3s;
+    color: #e8d9b0 !important;
+    position: relative;
+}
+
+.nav-link::after {
+    content: '';
+    display: block;
+    height: 2px;
+    width: 0;
+    background: #c9a84c;
+    border-radius: 2px;
+    transition: width 0.22s;
+    position: absolute;
+    bottom: 0; left: 50%; transform: translateX(-50%);
+}
+
+.nav-link:hover::after, .nav-link.active::after { width: 60%; }
+
+.nav-link:hover{
+    color:#f0d080 !important;
+    background: rgba(201,168,76,0.12);
+    border-radius: 8px;
+}
+
+.navbar-toggler { border-color: rgba(201,168,76,0.4) !important; }
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28201,168,76,0.9%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e") !important;
+}
+
+/* Carousel */
+.carousel-item img{
+    height:600px;
+    object-fit:cover;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    filter: drop-shadow(0 0 4px #c9a84c);
+}
+
+/* Content */
+.content{
+    text-align:center;
+    padding:70px 20px;
+    background: #fdf8ee;
+}
+
+.content h1{
+    font-size:48px;
+    font-weight:bold;
+    margin-bottom:15px;
+    background: linear-gradient(90deg, #c9a84c, #a8893a);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.content p{
+    font-size:18px;
+    color:#7a6a3a;
+}
+
+/* Footer */
+footer{
+    background: linear-gradient(135deg, #111, #1a1100);
+    color:white;
+    padding:50px 20px;
+    text-align:center;
+    border-top: 2px solid rgba(201,168,76,0.3);
+}
+
+footer h2{
+    font-size:32px;
+    margin-bottom:10px;
+    background: linear-gradient(90deg, #c9a84c, #f0d080);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+footer p{
+    margin-bottom:20px;
+    font-size:15px;
+    color:#a89060;
+}
+
+.footer-links{
+    margin-bottom:20px;
+}
+
+.footer-links a{
+    color: #e8d9b0;
+    text-decoration:none;
+    margin:0 15px;
+    font-size:16px;
+    transition:0.3s;
+}
+
+.footer-links a:hover{
+    color:#f0d080;
+}
+
+.social-icons a{
+    color: #e8d9b0;
+    margin:0 12px;
+    font-size:18px;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+.social-icons a:hover{
+    color:#f0d080;
+}
+
+.copyright{
+    margin-top:20px;
+    font-size:14px;
+    color:#a89060;
+    border-top: 1px solid rgba(201,168,76,0.2);
+    padding-top: 15px;
+}
+
+/* Responsive */
+@media(max-width:768px){
+    .carousel-item img{
+        height:350px;
+    }
+
+    .content h1{
+        font-size:32px;
+    }
+
+    .navbar{
+        padding:10px 20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+<nav class="navbar navbar-expand-lg bg-white">
+<div class="container-fluid">
+<a class="navbar-brand" href="#">Shopify</a>
+
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="navbarNav">
+<ul class="navbar-nav ms-auto">
+<li class="nav-item">
+<a class="nav-link active" href="#">Home</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="feature.html">Features</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="pricing.html">Pricing</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="product.html">Product</a>
+</li>
+</ul>
+</div>
+</div>
+</nav>
+
+<div id="carouselExample" class="carousel slide" data-bs-ride="carousel">
+<div class="carousel-inner">
+
+<div class="carousel-item active">
+<img src="imag1.jpg" class="d-block w-100">
+</div>
+
+<div class="carousel-item">
+<img src="img.jpg" class="d-block w-100">
+</div>
+
+<div class="carousel-item">
+<img src="img2.jpg" class="d-block w-100">
+</div>
+
+</div>
+
+<button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+<span class="carousel-control-prev-icon"></span>
+</button>
+
+<button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+<span class="carousel-control-next-icon"></span>
+</button>
+</div>
+
+<div class="content">
+<h1>Welcome to My Website</h1>
+<p>This is sample page content.</p>
+</div>
+
+<footer>
+<h2>My Website</h2>
+<p>Your trusted service partner</p>
+
+<div class="footer-links">
+<a href="#">Home</a>
+<a href="#">About</a>
+<a href="#">Services</a>
+<a href="#">Contact</a>
+</div>
+
+<div class="social-icons">
+<a href="#">Facebook</a>
+<a href="#">Instagram</a>
+<a href="#">Twitter</a>
+</div>
+
+<div class="copyright">
+&copy; 2026 My Website | All Rights Reserved
+</div>
+</footer>
+
+</body>
+</html>
